@@ -1,0 +1,9 @@
+{
+ "appId": "com.ganriel.game",
+ "appName": "Ganriel the Game",
+ "webDir": "www",
+ "backgroundColor": "#0d0b16",
+ "server": {
+  "androidScheme": "https"
+ }
+}
